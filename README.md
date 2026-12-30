@@ -1,34 +1,50 @@
-# Syed Shehsawar Ahmad
+![Syed Shehsawar Ahmad — Software Engineering at UET Mardan, backend development and APIs](assets/profile-banner.svg)
 
-Software engineering student at the University of Engineering and Technology (UET) Mardan, Pakistan. I'm interested in backend development, database design and building reliable APIs.
+<p align="center">
+  <a href="https://syed-portfolio-three-blond.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://flutter-calculator-drab.vercel.app/"><strong>Calculator demo</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/"><strong>LinkedIn</strong></a>
+</p>
+
+## About me
+
+I'm a software engineering student at the University of Engineering and Technology (UET) Mardan, Pakistan. I'm learning to design reliable APIs, work with databases and build applications through practical projects.
 
 **Open to backend and software engineering internships.**
 
-[Portfolio](https://syed-portfolio-three-blond.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/)
+## Selected projects
 
-## Selected public projects
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Luxais** | E-commerce storefront, inventory, cash-on-delivery orders and shipment tracking using JavaScript, Vite and Supabase. | [Source code](https://github.com/syedshehsawarahmad-svg/luxais-) |
+| **Personal Portfolio** | Responsive static website presenting my education, skills and projects. | [Live website](https://syed-portfolio-three-blond.vercel.app/) · [Source](https://github.com/syedshehsawarahmad-svg/syed-portfolio) |
+| **Flutter Calculator** | Arithmetic, decimal input and division-by-zero handling. Built with Flutter and Dart, with automated widget tests. | [Live demo](https://flutter-calculator-drab.vercel.app/) · [Source](https://github.com/syedshehsawarahmad-svg/calculater_through_flutter) |
 
-| Project | Focus | Technologies |
-| --- | --- | --- |
-| [Luxais](https://github.com/syedshehsawarahmad-svg/luxais-) | Storefront, inventory, cash-on-delivery checkout and order tracking | JavaScript, Vite, Supabase, PostgreSQL |
-| [Personal portfolio](https://github.com/syedshehsawarahmad-svg/syed-portfolio) | Responsive static website showcasing my projects and education | HTML, CSS, JavaScript |
-| [Flutter calculator](https://github.com/syedshehsawarahmad-svg/calculater_through_flutter) | Arithmetic, decimal input, error handling and widget tests | Dart, Flutter |
-
-Each repository includes a README with setup instructions and its current scope.
+The portfolio and calculator are deployed on Vercel. Luxais requires a configured Supabase environment for its database-backed workflows.
 
 ## Backend learning journey
 
-I'm working through ten progressively structured backend projects, from a native HTTP server to REST APIs, database persistence, authentication, order management, WebSockets and caching. The learning repository includes OpenAPI specifications, Postman collections, Docker configurations and automated tests. These are local learning projects; the repository is currently private.
+I'm working through a series of **10 progressively structured backend projects**, with OpenAPI specifications, Postman collections, Docker configurations and automated tests.
+
+| Stage | Topics |
+| :--- | :--- |
+| **Foundations** | HTTP, routing, REST, CRUD and validation |
+| **Data & security** | MongoDB, PostgreSQL, authentication, authorization and transactions |
+| **Advanced backend** | WebSockets, caching, observability, automated tests and containerization |
+
+The backend learning repository is private. My current goal is to understand each project well enough to explain its design decisions, implement a new feature and test edge cases independently.
 
 ## Technologies I'm practicing
 
-- **Backend:** Node.js, Express, REST APIs and Python
-- **Databases:** PostgreSQL, MongoDB, Redis and Supabase
-- **Web and mobile:** HTML, CSS, JavaScript, Dart and Flutter
-- **Development tools:** Git, GitHub, Postman, OpenAPI, Docker and automated testing
+| Area | Tools |
+| :--- | :--- |
+| **Backend & APIs** | Node.js, Express, Python, REST, OpenAPI, Postman |
+| **Databases & caching** | PostgreSQL, MongoDB, Redis, Supabase |
+| **Web & mobile** | HTML, CSS, JavaScript, Dart, Flutter |
+| **Development workflow** | Git, GitHub, Docker, automated testing, Vercel |
 
-My current focus is understanding each project's architecture, explaining implementation decisions and testing edge cases.
+## Let's connect
 
-## Connect
+I'm interested in internship opportunities and projects where I can learn from experienced engineers and contribute to a team.
 
-I'm interested in internship opportunities and projects where I can learn from experienced engineers and contribute to a team. [Connect with me on LinkedIn](https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/).
+[Visit my portfolio](https://syed-portfolio-three-blond.vercel.app/) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/).
