@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Syed Shehsawar Ahmad</title>
+  <desc id="desc">Software engineering student at UET Mardan, focused on backend development, APIs and databases.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1815"/>
+      <stop offset="1" stop-color="#102d25"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#a7f3d0" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <clipPath id="corners"><rect width="1200" height="330" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="1200" height="330" fill="url(#background)"/>
+    <rect x="730" width="470" height="330" fill="url(#grid)"/>
+    <path d="M740 36V294" stroke="#49786a" stroke-opacity=".5"/>
+    <rect x="45" y="39" width="38" height="4" rx="2" fill="url(#accent)"/>
+    <text x="95" y="45" fill="#91e8c1" font-size="18" font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="1.4">SOFTWARE ENGINEERING  /  UET MARDAN</text>
+    <g fill="#f3faf7" font-size="65" font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="700" letter-spacing="-1.8">
+      <text x="45" y="122">Syed Shehsawar</text>
+      <text x="45" y="192">Ahmad<tspan fill="#6ee7b7">.</tspan></text>
+    </g>
+    <text x="47" y="235" fill="#b6d2c8" font-size="24" font-family="system-ui,Segoe UI,Arial,sans-serif">Backend development · APIs · Databases</text>
+    <rect x="45" y="263" width="260" height="35" rx="17.5" fill="#174634" stroke="#37745b"/>
+    <circle cx="65" cy="280.5" r="4.5" fill="#6ee7b7"/>
+    <text x="81" y="286" fill="#bff5da" font-size="18" font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="600">Open to internships</text>
+
+    <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+      <text x="785" y="46" font-size="17" font-weight="600" fill="#a7d9c6" letter-spacing="1">BACKEND FOCUS</text>
+      <rect x="784" y="69" width="368" height="214" rx="17" fill="#0b1c19" stroke="#3b6257"/>
+      <path d="M784 105h368" stroke="#34564d"/>
+      <circle cx="803" cy="87" r="4" fill="#6ee7b7"/>
+      <circle cx="817" cy="87" r="4" fill="#487162"/>
+      <circle cx="831" cy="87" r="4" fill="#487162"/>
+      <text x="848" y="92" font-size="13" fill="#9db9af">request flow</text>
+      <g stroke="#426d61" fill="#16382e" stroke-width="1.3">
+        <rect x="800" y="132" width="94" height="66" rx="10"/>
+        <rect x="921" y="132" width="94" height="66" rx="10" fill="#1e5140" stroke="#6ee7b7"/>
+        <rect x="1042" y="132" width="94" height="66" rx="10"/>
+      </g>
+      <g fill="none" stroke="#a2f0cf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="832" y="143" width="30" height="19" rx="3"/>
+        <path d="M847 162v5m-11 0h22"/>
+        <path d="M959 144l-8 9 8 9m18-18 8 9-8 9m-10-21-5 24"/>
+        <ellipse cx="1089" cy="147" rx="15" ry="5"/>
+        <path d="M1074 147v15c0 3 7 5 15 5s15-2 15-5v-15m-30 7c0 3 7 5 15 5s15-2 15-5"/>
+        <path d="M899 165h17m-4-4 4 4-4 4m108-4h17m-4-4 4 4-4 4"/>
+      </g>
+      <g fill="#e1f5eb" font-size="15" font-weight="600" text-anchor="middle">
+        <text x="847" y="186">Client</text>
+        <text x="968" y="186">REST API</text>
+        <text x="1089" y="186">Database</text>
+      </g>
+      <path d="M801 221h334" stroke="#34564d"/>
+      <text x="801" y="247" font-size="16" fill="#afcfbf">Node.js  ·  Express  ·  PostgreSQL</text>
+      <circle cx="801" cy="264" r="3.5" fill="#6ee7b7"/>
+      <text x="812" y="269" font-size="13" fill="#91c6b2">Learning through practical projects</text>
+    </g>
+    <rect x="0" y="326" width="1200" height="4" fill="url(#accent)"/>
+  </g>
+</svg>
