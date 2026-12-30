@@ -1,18 +1,34 @@
 # Syed Shehsawar Ahmad
 
-I study software engineering at UET Mardan in Pakistan. I'm looking for a **backend or software engineering internship** where I can work on APIs and databases.
+Software engineering student at the University of Engineering and Technology (UET) Mardan, Pakistan. I'm interested in backend development, database design and building reliable APIs.
+
+**Open to backend and software engineering internships.**
 
 [Portfolio](https://syed-portfolio-three-blond.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/)
 
-## Where to start
+## Selected public projects
 
-**[Luxais](https://github.com/syedshehsawarahmad-svg/luxais-)** is a storefront with an admin dashboard built with JavaScript, Vite and Supabase. Follow a cash-on-delivery order from checkout to the dashboard, where the seller can update its status and add a courier reference. The project also covers inventory management with PostgreSQL.
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [Luxais](https://github.com/syedshehsawarahmad-svg/luxais-) | Storefront, inventory, cash-on-delivery checkout and order tracking | JavaScript, Vite, Supabase, PostgreSQL |
+| [Personal portfolio](https://github.com/syedshehsawarahmad-svg/syed-portfolio) | Responsive static website showcasing my projects and education | HTML, CSS, JavaScript |
+| [Flutter calculator](https://github.com/syedshehsawarahmad-svg/calculater_through_flutter) | Arithmetic, decimal input, error handling and widget tests | Dart, Flutter |
 
-| Project | What to look for |
-| --- | --- |
-| [Flutter calculator](https://github.com/syedshehsawarahmad-svg/calculater_through_flutter) | How the calculator handles decimal input, arithmetic and division by zero in Dart. |
-| [Personal portfolio](https://github.com/syedshehsawarahmad-svg/syed-portfolio) | How I structure a static site using HTML, CSS and JavaScript. |
+Each repository includes a README with setup instructions and its current scope.
 
-## What I'm learning
+## Backend learning journey
 
-I started with a basic HTTP server in Node.js. Now I'm using Express to practice designing routes, validating requests and writing automated tests. I use OpenAPI to document what each endpoint accepts and Postman to check the responses.
+I'm working through ten progressively structured backend projects, from a native HTTP server to REST APIs, database persistence, authentication, order management, WebSockets and caching. The learning repository includes OpenAPI specifications, Postman collections, Docker configurations and automated tests. These are local learning projects; the repository is currently private.
+
+## Technologies I'm practicing
+
+- **Backend:** Node.js, Express, REST APIs and Python
+- **Databases:** PostgreSQL, MongoDB, Redis and Supabase
+- **Web and mobile:** HTML, CSS, JavaScript, Dart and Flutter
+- **Development tools:** Git, GitHub, Postman, OpenAPI, Docker and automated testing
+
+My current focus is understanding each project's architecture, explaining implementation decisions and testing edge cases.
+
+## Connect
+
+I'm interested in internship opportunities and projects where I can learn from experienced engineers and contribute to a team. [Connect with me on LinkedIn](https://www.linkedin.com/in/syed-shehsawar-ahmad-ba851b369/).
